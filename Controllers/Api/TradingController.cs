@@ -73,8 +73,6 @@ namespace Finsight.Controller
                 var capitalUsed = openBuyTrades.Sum(t => (t.Quantity * t.TradePrice) + t.Commission);
                 var cashLeft = totalCapital - capitalUsed;
                 
-                var availableProfit = await _tradingService.GetAvailableBalanceAsync(userId);
-                cashLeft += availableProfit;
 
                 return Ok(new { trades = openTrades, cashLeft = cashLeft, totalCapital = totalCapital });
             }
