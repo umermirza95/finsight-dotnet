@@ -41,7 +41,8 @@ namespace Finsight.Enums
         Insurance,
         Withdrawal,
         Reinvestment,
-        BrokerFee
+        BrokerFee,
+        Interest
     }
 
     public enum BrokerType
